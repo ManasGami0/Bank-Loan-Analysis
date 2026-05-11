@@ -77,12 +77,10 @@ The project includes multiple SQL-based analyses such as:
 ## Dashboard Preview
 
 ### Monthly Loan Applications Analysis
-
-![Monthly Loan Applications](Monthly-Loan-Applications.png)
+![Monthly Loan Applications](Monthly-Loan-Application-Trend.png)
 
 ### Grade Interest Rate Analysis
-
-![Grade Interest Analysis](Grade-Interest-Analysis.png)
+![Grade Interest Analysis](GradeSub-Grade-Interest-Analysis.png)
 
 
 ## Conclusion
